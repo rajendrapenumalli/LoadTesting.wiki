@@ -1,0 +1,1 @@
+Server Hardware Configuration - That Impact Application Performance
